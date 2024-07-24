@@ -1,3 +1,2 @@
-# Install the Hyper terminal
-ibrew_cask hyper
+# Link the Hyper terminal
 ln -sf ~/.dotfiles/hyper.js ~/.hyper.js

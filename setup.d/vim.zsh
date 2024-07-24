@@ -1,5 +1,4 @@
 # Install VIM 8
-ibrew install vim
 ln -sf ~/.dotfiles/vimrc ~/.vimrc
 
 # Install VIM-Plug
@@ -8,6 +7,3 @@ ln -sf ~/.dotfiles/vimrc ~/.vimrc
 
 # Install Plugins
 vim '+PlugInstall!' '+PlugUpdate!' '+qa!'
-
-# Install CTags for better code navigation.
-ibrew install ctags

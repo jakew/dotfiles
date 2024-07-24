@@ -2,7 +2,7 @@
 set number
 set encoding=UTF-8
 set spelllang=en
-set timeoutlen=1000 ttimeoutlen=0
+set timeoutlen=1000 " ttimeoutlen=0
 set nocompatible
 syntax enable
 filetype plugin on
@@ -34,7 +34,7 @@ Plug 'tpope/vim-abolish'
 Plug 'tpope/vim-commentary'
 
 " Sensible defaults
-" Plug 'tpope/vim-sensible'
+Plug 'tpope/vim-sensible'
 
 " Automatic tabbing
 Plug 'tpope/vim-sleuth'
@@ -72,7 +72,7 @@ Plug 'edkolev/tmuxline.vim'
 " load local plugins
 let $local_vimrc = $HOME . "/.local.vimrc"
 if filereadable($local_vimrc)
-    source $local_vimrc
+  source $local_vimrc
 endif
     
 " ==============================================================================
