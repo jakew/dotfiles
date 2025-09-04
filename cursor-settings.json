@@ -1,0 +1,128 @@
+{
+  "gitlens.advanced.blame.customArguments": [
+    "--ignore-revs-file",
+    ".git-blame-ignore-revs"
+  ],
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+  "eslint.enable": true,
+  "eslint.format.enable": true,
+  "eslint.lintTask.enable": true,
+  "eslint.useFlatConfig": true,
+  "eslint.validate": [
+    "javascript",
+    "javascriptreact",
+    "typescript",
+    "typescriptreact"
+  ],
+  "eslint.workingDirectories": ["./tickets/frontend"],
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[less]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[mdx]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "git.openRepositoryInParentFolders": "never",
+  "editor.rulers": [80, 120],
+  "files.insertFinalNewline": true,
+  "jest.rootPath": "/Users/jake/Development/github.com/HiveHQ/tickets/tickets/frontend",
+  "cursor.cpp.disabledLanguages": ["plaintext", "markdown", "scminput"],
+  "workbench.preferredLightColorTheme": "Default Light+",
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false
+  },
+  "workbench.editor.editorActionsLocation": "titleBar",
+  "window.autoDetectColorScheme": true,
+  "python.testing.pytestEnabled": true,
+  "debugpy.showPythonInlineValues": true,
+  "python.terminal.activateEnvInCurrentTerminal": true,
+  "python.testing.unittestEnabled": true,
+  "files.autoSave": "afterDelay",
+  "editor.tokenColorCustomizations": {
+    "[*Light*]": {
+      "textMateRules": [
+        {
+          "scope": "ref.matchtext",
+          "settings": {
+            "foreground": "#000"
+          }
+        }
+      ]
+    },
+    "[*Dark*]": {
+      "textMateRules": [
+        {
+          "scope": "ref.matchtext",
+          "settings": {
+            "foreground": "#fff"
+          }
+        }
+      ]
+    }
+  },
+  "python.languageServer": "Pylance",
+  "workbench.preferredDarkColorTheme": "Default Dark+",
+  "cSpell.userWords": [
+    "adaccountreachestimate",
+    "adassetfeedspec",
+    "adgeolocation",
+    "adimage",
+    "adlabels",
+    "adobjects",
+    "adset",
+    "adsets",
+    "advideo",
+    "bothify",
+    "dateutil",
+    "descs",
+    "fcsu",
+    "instream",
+    "PREAPPROVED",
+    "SHOWTIMES",
+    "targetinggeolocation",
+    "targetingsearch",
+    "usefixtures"
+  ],
+  "python.analysis.diagnosticMode": "openFilesOnly",
+  "python.analysis.exclude": [
+    "**/migrations",
+    "**/celery.py",
+    "**/node_modules/**",
+    "**/.git/**",
+    "**/__pycache__/**",
+    "**/venv/**",
+    "**/*.pyc"
+  ],
+  "python.analysis.userFileIndexingLimit": 10000,
+  "python.analysis.typeCheckingMode": "basic",
+  "editor.renderControlCharacters": false,
+  "editor.renderWhitespace": "all"
+}

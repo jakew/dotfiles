@@ -1,0 +1,19 @@
+brew "pyenv"
+
+
+
+
+
+
+# Python
+cursor --install-extension ms-python.debugpy
+cursor --install-extension ms-python.python
+cursor --install-extension ms-python.vscode-pylance
+cursor --install-extension charliermarsh.ruff
+
+# Typescript
+cursor --install-extension ms-vscode.vscode-typescript-next
+cursor --install-extension orta.vscode-jest
+cursor --install-extension esbenp.prettier-vscode
+cursor --install-extension dbaeumer.vscode-eslint
+

@@ -1,4 +1,4 @@
-# Install VIM 8
+# Symlink VIM 8
 ln -sf ~/.dotfiles/vimrc ~/.vimrc
 
 # Install VIM-Plug

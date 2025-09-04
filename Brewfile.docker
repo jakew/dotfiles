@@ -1,0 +1,11 @@
+# App
+
+cask "docker"
+
+## Cursor
+cursor --install-extension ms-azuretools.vscode-containers
+cursor --install-extension ms-azuretools.vscode-docker
+cursor --install-extension anysphere.remote-containers
+
+## Tangentially related
+cursor --install-extension tilt-dev.tiltfile

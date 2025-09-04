@@ -1,0 +1,5 @@
+# App
+cask "postico"
+
+# Cursor Extension
+cursor --install-extension bradymholt.pgformatter

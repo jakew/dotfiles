@@ -1,0 +1,6 @@
+# Tools
+brew "delve"
+
+# Cursor Extensions
+cursor --install-extension golang.go
+cursor --install-extension 766b.go-outliner

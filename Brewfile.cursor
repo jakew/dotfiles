@@ -1,0 +1,12 @@
+# App
+cask "cursor"
+
+# Extensions
+cursor --install-extension romanpeshkov.vscode-text-tables
+cursor --install-extension stkb.rewrap
+cursor --install-extension streetsidesoftware.code-spell-checker
+cursor --install-extension alefragnani.bookmarks
+cursor --install-extension deerawan.vscode-dash
+cursor --install-extension github.vscode-github-actions
+cursor --install-extension iliazeus.vscode-ansi
+cursor --install-extension ms-vsliveshare.vsliveshare
